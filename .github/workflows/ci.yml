@@ -67,7 +67,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Install Helm
-        uses: azure/setup-helm@v4
+        uses: azure/setup-helm@v5
 
       - name: Lint Chart
         run: helm lint deploy/helm/otel-tail-sampler
