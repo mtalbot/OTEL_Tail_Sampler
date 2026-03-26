@@ -35,7 +35,7 @@ jobs:
           install_only: true
 
       - name: Install kubectl
-        uses: azure/setup-kubectl@v4
+        uses: azure/setup-kubectl@v5
 
       - name: Run Integration Test
         run: ./integration/run_integration_test.sh
